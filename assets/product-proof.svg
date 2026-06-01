@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" role="img" aria-labelledby="title desc">
+  <title id="title">Sudoku Elite product proof</title>
+  <desc id="desc">A structured product card showing Sudoku Elite shipped on iOS and Android with 1K plus Google Play downloads.</desc>
+  <defs>
+    <linearGradient id="card" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#081321"/><stop offset="1" stop-color="#091c24"/></linearGradient>
+    <linearGradient id="line" x1="0" x2="1"><stop offset="0" stop-color="#7dd3fc"/><stop offset="1" stop-color="#8bffe2"/></linearGradient>
+    <style>
+      .h{font-family:Inter,Segoe UI,Arial,sans-serif;font-weight:800;fill:#f8fafc;letter-spacing:-.5px}.b{font-family:Inter,Segoe UI,Arial,sans-serif;fill:#afbac8}.m{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-weight:800;letter-spacing:.8px;fill:#8bffe2}.s{font-family:Inter,Segoe UI,Arial,sans-serif;font-weight:700;fill:#e5edf6}
+    </style>
+  </defs>
+  <rect x="20" y="18" width="1160" height="264" rx="28" fill="url(#card)" stroke="#273a52"/>
+  <rect x="54" y="52" width="240" height="196" rx="24" fill="#0c1728" stroke="#2d4059"/>
+  <text class="m" x="78" y="86" font-size="14">SHIPPED PRODUCT</text>
+  <text class="h" x="78" y="132" font-size="44">1K+</text>
+  <text class="s" x="78" y="160" font-size="17">Google Play downloads</text>
+  <text class="b" x="78" y="194" font-size="14">Sudoku Elite is live on both</text>
+  <text class="b" x="78" y="216" font-size="14">major mobile platforms.</text>
+  <path d="M78 232 H232" stroke="url(#line)" stroke-width="3" stroke-linecap="round" stroke-dasharray="154" stroke-dashoffset="154">
+    <animate attributeName="stroke-dashoffset" values="154;0;0" keyTimes="0;0.7;1" dur="5s" repeatCount="indefinite"/>
+  </path>
+
+  <!-- middle product anatomy -->
+  <g transform="translate(350 52)">
+    <text class="h" x="0" y="20" font-size="24">Sudoku Elite: Classic Logic</text>
+    <text class="b" x="0" y="52" font-size="15">Clean interaction, daily play, smart tools,</text>
+    <text class="b" x="0" y="76" font-size="15">progress tracking, and polished release quality.</text>
+    <g transform="translate(0 108)">
+      <rect x="0" y="0" width="106" height="92" rx="18" fill="#0f1d31" stroke="#304760"/>
+      <text class="m" x="53" y="35" font-size="20" text-anchor="middle">9×9</text>
+      <text class="b" x="53" y="62" font-size="12" text-anchor="middle">classic board</text>
+      <rect x="130" y="0" width="126" height="92" rx="18" fill="#0f1d31" stroke="#304760"/>
+      <text class="m" x="193" y="35" font-size="20" text-anchor="middle">6</text>
+      <text class="b" x="193" y="62" font-size="12" text-anchor="middle">difficulty levels</text>
+      <rect x="280" y="0" width="138" height="92" rx="18" fill="#0f1d31" stroke="#304760"/>
+      <text class="m" x="349" y="35" font-size="20" text-anchor="middle">UX</text>
+      <text class="b" x="349" y="62" font-size="12" text-anchor="middle">hints • notes • stats</text>
+    </g>
+  </g>
+
+  <!-- right miniature board with deliberate solve sequence -->
+  <g transform="translate(900 64)">
+    <rect x="0" y="0" width="176" height="176" rx="22" fill="#0c1728" stroke="#2e435c"/>
+    <g transform="translate(26 26)">
+      <rect width="124" height="124" rx="8" fill="#07111f" stroke="#425e7b"/>
+      <g stroke="#314c68" stroke-width="1"><path d="M13.78 0V124 M27.56 0V124 M55.12 0V124 M68.9 0V124 M96.46 0V124 M110.24 0V124 M0 13.78H124 M0 27.56H124 M0 55.12H124 M0 68.9H124 M0 96.46H124 M0 110.24H124"/></g>
+      <g stroke="#7dd3fc" stroke-width="2"><path d="M41.33 0V124 M82.66 0V124 M0 41.33H124 M0 82.66H124"/></g>
+      <rect x="41.33" y="41.33" width="13.78" height="13.78" fill="#8bffe2" opacity="0.12"><animate attributeName="opacity" values="0.12;0.55;0.12" dur="3.8s" repeatCount="indefinite"/></rect>
+      <rect x="82.66" y="68.9" width="13.78" height="13.78" fill="#f6c177" opacity="0.08"><animate attributeName="opacity" values="0.08;0.42;0.08" begin="1s" dur="3.8s" repeatCount="indefinite"/></rect>
+      <rect x="27.56" y="96.46" width="13.78" height="13.78" fill="#7dd3fc" opacity="0.08"><animate attributeName="opacity" values="0.08;0.42;0.08" begin="2s" dur="3.8s" repeatCount="indefinite"/></rect>
+    </g>
+  </g>
+</svg>

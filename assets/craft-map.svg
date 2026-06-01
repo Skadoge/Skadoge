@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" role="img" aria-labelledby="title desc">
+  <title id="title">Engineering focus map</title>
+  <desc id="desc">Three carefully spaced cards showing Flutter product craft, game systems, and AI engineering.</desc>
+  <defs>
+    <style>.h{font-family:Inter,Segoe UI,Arial,sans-serif;font-weight:800;fill:#f8fafc}.b{font-family:Inter,Segoe UI,Arial,sans-serif;fill:#aeb9c8}.m{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-weight:800;letter-spacing:.7px}</style>
+    <linearGradient id="g1" x1="0" x2="1"><stop offset="0" stop-color="#7dd3fc"/><stop offset="1" stop-color="#8bffe2"/></linearGradient>
+  </defs>
+  <rect x="20" y="18" width="1160" height="284" rx="28" fill="#07111f" stroke="#26384f"/>
+  <text class="h" x="64" y="68" font-size="26">What I’m optimizing for</text>
+  <text class="b" x="64" y="96" font-size="15">Three connected directions: shipped mobile quality, playful systems, and intelligent experiences.</text>
+
+  <g transform="translate(64 128)">
+    <rect x="0" y="0" width="322" height="128" rx="22" fill="#0c1728" stroke="#2c4058"/>
+    <g transform="translate(26 28)">
+      <rect x="0" y="0" width="52" height="72" rx="14" fill="#101f34" stroke="#38516d"/>
+      <rect x="10" y="14" width="32" height="8" rx="4" fill="#7dd3fc" opacity=".85"><animate attributeName="x" values="10;16;10" dur="4.5s" repeatCount="indefinite"/></rect>
+      <rect x="10" y="32" width="32" height="8" rx="4" fill="#8bffe2" opacity=".55"><animate attributeName="width" values="24;32;24" dur="4.5s" repeatCount="indefinite"/></rect>
+      <rect x="10" y="50" width="32" height="8" rx="4" fill="#f6c177" opacity=".5"/>
+    </g>
+    <text class="h" x="100" y="42" font-size="19">Flutter product craft</text>
+    <text class="b" x="100" y="72" font-size="14">Clean UI, reliable state, smooth</text>
+    <text class="b" x="100" y="94" font-size="14">release-ready mobile experiences.</text>
+  </g>
+
+  <g transform="translate(439 128)">
+    <rect x="0" y="0" width="322" height="128" rx="22" fill="#0c1728" stroke="#2c4058"/>
+    <g transform="translate(25 31)" fill="none" stroke-linecap="round">
+      <circle cx="12" cy="12" r="6" fill="#8bffe2"/><circle cx="48" cy="12" r="6" fill="#7dd3fc"/><circle cx="30" cy="48" r="6" fill="#f6c177"/>
+      <path d="M18 12H42 M45 17L34 43 M26 43L15 17" stroke="#38516d" stroke-width="3"/>
+      <path d="M18 12H42" stroke="url(#g1)" stroke-width="3" stroke-dasharray="24" stroke-dashoffset="24"><animate attributeName="stroke-dashoffset" values="24;0;24" dur="4.8s" repeatCount="indefinite"/></path>
+    </g>
+    <text class="h" x="100" y="42" font-size="19">Game systems</text>
+    <text class="b" x="100" y="72" font-size="14">Rules, progression, feedback, and</text>
+    <text class="b" x="100" y="94" font-size="14">loops that keep play satisfying.</text>
+  </g>
+
+  <g transform="translate(814 128)">
+    <rect x="0" y="0" width="322" height="128" rx="22" fill="#0c1728" stroke="#2c4058"/>
+    <g transform="translate(24 29)">
+      <path d="M10 54 C34 10, 58 10, 82 54" fill="none" stroke="#38516d" stroke-width="3"/>
+      <circle cx="10" cy="54" r="6" fill="#7dd3fc"/><circle cx="46" cy="20" r="6" fill="#8bffe2"/><circle cx="82" cy="54" r="6" fill="#f6c177"/>
+      <circle cx="46" cy="20" r="10" fill="none" stroke="#8bffe2" opacity="0.28"><animate attributeName="r" values="8;18;8" dur="4s" repeatCount="indefinite"/><animate attributeName="opacity" values=".28;.04;.28" dur="4s" repeatCount="indefinite"/></circle>
+    </g>
+    <text class="h" x="120" y="42" font-size="19">AI engineering</text>
+    <text class="b" x="120" y="72" font-size="14">Practical AI layers that support</text>
+    <text class="b" x="120" y="94" font-size="14">useful, adaptive app behavior.</text>
+  </g>
+</svg>
